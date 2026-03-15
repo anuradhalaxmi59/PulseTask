@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896501817783",
+    "project_id": "pulsetask-79787",
+    "storage_bucket": "pulsetask-79787.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896501817783:android:b3d3c54742f4c5800d4832",
+        "android_client_info": {
+          "package_name": "com.example.pulsetask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqIXOupRvlwmGG5wfVTBnh87AGUXXn0yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
